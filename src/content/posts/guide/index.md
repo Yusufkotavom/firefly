@@ -40,6 +40,8 @@ draft: false
 | `image`       | 文章封面图片路径。<br/>1. 以 `http://` 或 `https://` 开头：使用网络图片<br/>2. 以 `/` 开头：`public` 目录中的图片<br/>3. 不带任何前缀：相对于 markdown 文件的路径 |
 | `tags`        | 文章标签。                                                                                                                                                                                          |
 | `category`    | 文章分类。                                                                                                                                                                                          |
+| `project`     | 项目名（用于 universal blog + marketing blog 的内容归属，例如 `firefly`、`landing-page`）。                                                                                                                                |
+| `service`     | 服务维度标签（数组），例如 `[sanity, vercel, seo]`，用于跨博客内容聚合与筛选。                                                                                                                                    |
 | `lang`        | 文章语言代码（如 `zh-CN`）。仅当文章语言与站点默认语言不同时设置。                                                                                                                                    |
 | `licenseName` | 文章内容的许可证名称。                                                                                                                                                                              |
 | `licenseUrl`  | 文章内容的许可证链接。                                                                                                                                                                              |
